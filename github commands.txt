@@ -20,3 +20,6 @@ git status
 git commit -m "comit message"
 git push
 
+create a new branch
+git checkout -b "branchName"
+
