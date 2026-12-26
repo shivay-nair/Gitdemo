@@ -1,0 +1,22 @@
+for first time config in your system
+
+git config --global user.name"shivay-nair"
+git config --global user.email"shivaynair@gmail.com"
+
+git config --global color.ui auto
+
+mandatory commands:
+
+git init
+git remote add origin https://github.com/shivay-nair/Gitdemo.git
+
+git pull origin main
+
+
+git status
+
+git add .
+git status
+git commit -m "comit message"
+git push
+
